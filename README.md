@@ -88,7 +88,7 @@ I'm passionate about Artificial Intelligence, Machine Learning, Generative AI, a
 
 ## 📈 Contribution Activity
 
-![GitHub Contributions](https://github-contributions.vercel.app/api/v1/Shubhamnexus-prog)
+![GitHub Contributions](https://github.pumbas.net/api/contributions/Shubhamnexus-prog)
 
 ---
 ## 🐍 GitHub Contribution Snake
