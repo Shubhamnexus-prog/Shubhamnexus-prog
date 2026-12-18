@@ -78,7 +78,7 @@ I'm passionate about Artificial Intelligence, Machine Learning, Generative AI, a
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shubhamnexus-prog&show_icons=true&include_all_commits=true&rank_icon=percentile&theme=tokyonight&hide_border=true)
+![Total Commits](https://github-readme-stats.vercel.app/api?username=Shubhamnexus-prog&show_icons=true&include_all_commits=true&hide=stars,issues,contribs&hide_rank=true&theme=tokyonight)prog&show_icons=true&include_all_commits=true&rank_icon=percentile&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shubhamnexus-prog&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)
 
