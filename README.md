@@ -1,4 +1,3 @@
-
 # 👋 Hi, I'm Shubham Gupta
 
 ### Aspiring AI Engineer | Generative AI | Agentic AI | Machine Learning
@@ -78,22 +77,30 @@ I'm passionate about Artificial Intelligence, Machine Learning, Generative AI, a
 
 ## 📊 GitHub Statistics
 
-![Total Commits](https://github-readme-stats.vercel.app/api?username=Shubhamnexus-prog&show_icons=true&include_all_commits=true&hide=stars,issues,contribs&hide_rank=true&theme=tokyonight)prog&show_icons=true&include_all_commits=true&rank_icon=percentile&theme=tokyonight&hide_border=true)
+### 🏆 GitHub Stats & Grade
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shubhamnexus-prog&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shubhamnexus-prog&show_icons=true&include_all_commits=true&rank_icon=default&theme=tokyonight&hide_border=true&number_format=long)](https://github.com/Shubhamnexus-prog)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Shubhamnexus-prog&theme=tokyonight&hide_border=true)
+### 💻 Top Languages
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shubhamnexus-prog&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)](https://github.com/Shubhamnexus-prog?tab=repositories)
+
+### 🔥 GitHub Streak
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=Shubhamnexus-prog&theme=tokyonight&hide_border=true)](https://github.com/Shubhamnexus-prog)
 
 ---
 
 ## 📈 Contribution Activity
 
-![GitHub Contributions](https://github.pumbas.net/api/contributions/Shubhamnexus-prog)
+[![Contribution Activity](https://github.pumbas.net/api/contributions/Shubhamnexus-prog)](https://github.com/Shubhamnexus-prog)
 
 ---
+
 ## 🐍 GitHub Contribution Snake
 
 [![GitHub Contribution Snake](https://gitshine.com/card/Shubhamnexus-prog?layout=snake)](https://gitshine.com/stats/Shubhamnexus-prog)
+
 ---
 
 ## 🎯 Currently Learning
@@ -122,4 +129,5 @@ I'm interested in collaborating on:
 
 ⭐ **Learn Continuously | Build Consistently | Innovate Fearlessly 🚀**
 
+**🎯 Goal: A+ GitHub Grade**
 
