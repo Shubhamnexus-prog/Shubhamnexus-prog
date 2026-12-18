@@ -61,7 +61,7 @@ I enjoy exploring various domains of Artificial Intelligence and Data Science. I
 ---
 ## 🏆 GitHub Profile Grade
 
-![Grade](https://img.shields.io/badge/GitHub%20Grade-A%2B-brightgreen?style=for-the-badge)
+![Grade](https://img.shields.io/badge/GitHub%20Grade-A%2A+brightgreen?style=for-the-badge)
 
 **Total Stars Earned:** ⭐ 32  
 **Total Commits (Last Year):** 314  
