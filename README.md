@@ -88,14 +88,12 @@ I'm passionate about Artificial Intelligence, Machine Learning, Generative AI, a
 
 ## 📈 Contribution Activity
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Shubhamnexus-prog&theme=tokyo-night&hide_border=true)
+![GitHub Contributions](https://github-contributions.vercel.app/api/v1/Shubhamnexus-prog)
 
 ---
-
 ## 🐍 GitHub Contribution Snake
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/Shubhamnexus-prog/Shubhamnexus-prog/output/github-contribution-grid-snake.svg)
-
+[![GitHub Contribution Snake](https://gitshine.com/card/Shubhamnexus-prog?layout=snake)](https://gitshine.com/stats/Shubhamnexus-prog)
 ---
 
 ## 🎯 Currently Learning
