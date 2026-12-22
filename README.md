@@ -74,6 +74,8 @@ I'm passionate about Artificial Intelligence, Machine Learning, Generative AI, a
 | [GitHub Explore](https://github.com/Shubhamnexus-prog/GitHub-Explore) | GitHub repository exploration | Git, GitHub |
 
 ---
+[![Shubhamnexus-prog's GitHub achievements](https://gitshine.com/card/Shubhamnexus-prog?layout=achievements)](https://gitshine.com/achievements/Shubhamnexus-prog)
+
 
 ## 📊 GitHub Statistics
 
